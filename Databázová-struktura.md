@@ -13,5 +13,9 @@ Přílohou tohoto dokumentu je relační model ve formě ERD diagramu zachycují
 
 ## Konceptuální model 
 Abstraktní model struktury pro ukládání jazykově závislých dat s napojením na základní číselníky a s vymezením verzované části datového modelu
+![Konceptuální model](https://github.com/Mapybezbarier/mapybezbarier/blob/master/db-scheme/priloha-a-erd-konceptualni-model.png)
 ## Logický model klíčové části aplikace
 Rozpracování konceptuálního modelu; uživatelé; hlavní entita nesoucí data o přístupnosti objektů a její provázání s číselníky, které jsou součástí možností filtrování frontendové části a API; hierarchická struktura objektů.
+![Logický model](https://github.com/Mapybezbarier/mapybezbarier/blob/master/db-scheme/priloha-b-erd-logicky-model.png)
+## Schéma
+[full-scheme.sql](https://github.com/Mapybezbarier/mapybezbarier/blob/master/db-scheme/full-scheme.sql)
