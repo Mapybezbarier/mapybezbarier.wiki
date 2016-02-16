@@ -8,5 +8,6 @@ API počítá s implementací jedné metody s možností získání objektů d
 * vyššího územně samosprávného celku – regionu,
 * města / obce,
 * městského obvodu / městské části územně členěného statutárního města.
+
 Metoda pro získání objektů také nabízí možnost omezit objekty na základě data jejich poslední modifikace.
 Specifikace metod API je dostupná na adrese http://docs.mapybezbarier.apiary.io
